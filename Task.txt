@@ -12,3 +12,5 @@ user.email=ai.sowmyag@gmail.com
 10. add the bug code file bug_fix_2.txt
 11. push the bug fix to online repo to bug_fix2 branch
 12. Cherry pick the bug_fix_2.txt and bring to bug_fix1 branch
+13. Push an update to bug_fix1 branch
+14. There was a mistake in task 13 while committing, revert the bug_fix1 branch to previous commit.
