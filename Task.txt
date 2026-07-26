@@ -1,0 +1,14 @@
+user.name=Sowmya G
+user.email=ai.sowmyag@gmail.com
+1. Create a new repository online
+2. Clone that repo in your local machine
+3. Check the remote-v.if remote is not set it.
+4. Create a file in main/Master, and push it to repo.
+5. Create a branch named as bug_fix1
+6. add the bug code file ( anyfile)
+7. push the bug fix to online repo to bug_fix1 branch
+8. merge the bug_fix1 branch with Main branch
+9. Create a new branch with name bug_fix2
+10. add the bug code file bug_fix_2.txt
+11. push the bug fix to online repo to bug_fix2 branch
+12. Cherry pick the bug_fix_2.txt and bring to bug_fix1 branch
